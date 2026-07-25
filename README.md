@@ -1,5 +1,5 @@
 # 💫 About Me:
-Pre-final year Computer Science student passionate about data science and analytics, skilled in Python, R, SQL, Excel, Power BI, and database design.
+Final year Computer Science student passionate about data science and analytics, skilled in Python, R, SQL, Excel, Power BI, and database design.
 <br>
 Building real-world projects in data processing, visualization, and insights with clean, practical code and dashboards.
 <Br>
